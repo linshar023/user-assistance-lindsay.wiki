@@ -6,3 +6,5 @@ Here is my documentation.
 | column 1 | column 2 | column 3 |
 --- |---| ---|
 | column 1 text | column 2 text | column 3 text |
+
+![Student typing on computer](https://github.com/linshar023/user-assistance-lindsay/blob/main/student-gf1f13344f_1920.jpg)
